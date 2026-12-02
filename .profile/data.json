@@ -1,9 +1,9 @@
 {
- "key": "3e9b1198",
+ "key": "b2f8d119",
  "stars": 18,
  "contributions": 1765,
  "repos": 9,
- "followers": 9,
+ "followers": 10,
  "languages": [
   [
    "TypeScript",
@@ -119,9 +119,13 @@
    {
     "c": 0,
     "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
     "today": true
    },
-   null,
    null,
    null,
    null
