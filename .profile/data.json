@@ -1,5 +1,5 @@
 {
- "key": "fb826d04",
+ "key": "cfb27019",
  "stars": 19,
  "contributions": 2780,
  "repos": 11,
@@ -124,15 +124,19 @@
    {
     "c": 0,
     "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 20,
+  "current": 0,
   "longest": 22
  },
  "pins": [
