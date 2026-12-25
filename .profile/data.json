@@ -1,5 +1,5 @@
 {
- "key": "cfb27019",
+ "key": "7f22d178",
  "stars": 19,
  "contributions": 2780,
  "repos": 11,
@@ -129,9 +129,13 @@
    {
     "c": 0,
     "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
     "today": true
    },
-   null,
    null
   ]
  ],
