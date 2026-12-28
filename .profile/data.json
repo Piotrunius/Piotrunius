@@ -1,7 +1,7 @@
 {
- "key": "de039436",
+ "key": "a68cfe16",
  "stars": 19,
- "contributions": 2780,
+ "contributions": 2660,
  "repos": 11,
  "followers": 10,
  "languages": [
@@ -109,9 +109,13 @@
    {
     "c": 0,
     "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
     "today": true
    },
-   null,
    null,
    null,
    null,
