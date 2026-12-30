@@ -1,6 +1,6 @@
 {
- "key": "79624ca9",
- "stars": 19,
+ "key": "edb9533",
+ "stars": 20,
  "contributions": 2666,
  "repos": 11,
  "followers": 10,
@@ -141,7 +141,7 @@
    "url": "https://github.com/Piotrunius/SystemUpdater",
    "text": "Modern, modular Linux / macOS system updater",
    "fork": false,
-   "stars": 15,
+   "stars": 16,
    "language": "Python",
    "topics": [
     "automation",
@@ -216,7 +216,7 @@
    "url": "https://github.com/Piotrunius/SystemUpdater",
    "text": "Modern, modular Linux / macOS system updater",
    "fork": false,
-   "stars": 15,
+   "stars": 16,
    "language": "Python",
    "topics": [
     "automation",
