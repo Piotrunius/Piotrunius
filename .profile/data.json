@@ -1,5 +1,5 @@
 {
- "key": "edb9533",
+ "key": "be4bf692",
  "stars": 20,
  "contributions": 2666,
  "repos": 11,
@@ -124,9 +124,13 @@
    {
     "c": 1,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 31,
     "today": true
    },
-   null,
    null,
    null
   ]
